@@ -14,7 +14,7 @@ export default function Header() {
             <div className="w-10 h-10 bg-gradient-to-r from-kid-pink to-kid-purple rounded-full flex items-center justify-center">
               <Baby className="text-white" size={20} />
             </div>
-            <h1 className="text-2xl font-bold text-gray-800">ZUrban Fashions</h1>
+            <h1 className="text-2xl font-bold text-gray-800">Z-Urban Fashions</h1>
           </div>
 
           {/* Navigation */}
