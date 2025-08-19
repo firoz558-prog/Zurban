@@ -11,7 +11,7 @@ export default function Footer() {
               <div className="w-8 h-8 bg-gradient-to-r from-kid-pink to-kid-purple rounded-full flex items-center justify-center">
                 <Baby className="text-white" size={16} />
               </div>
-              <h4 className="text-xl font-bold">KidStyle</h4>
+              <h4 className="text-xl font-bold">ZUrban Fashions</h4>
             </div>
             <p className="text-gray-300 text-sm">
               Making fashion fun for little ones with colorful, comfortable, and cool clothing.
@@ -59,7 +59,7 @@ export default function Footer() {
         
         <div className="border-t border-gray-700 mt-8 pt-8 text-center">
           <p className="text-gray-400 text-sm">
-            © 2024 KidStyle. All rights reserved. Made with ❤️ for little fashionistas.
+            © 2024 ZUrban Fashions. All rights reserved. Made with ❤️ for little fashionistas.
           </p>
         </div>
       </div>

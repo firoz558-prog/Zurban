@@ -1,6 +1,6 @@
 # Overview
 
-KidStyle is a React-based e-commerce application for children's clothing. The application features a colorful, kid-friendly interface with product browsing capabilities across different categories (boys, girls, babies, toddlers). It's built as a full-stack application with an Express.js backend and a React frontend using modern technologies like Drizzle ORM for database management and shadcn/ui for the component library.
+ZUrban Fashions is a React-based e-commerce application for children's clothing. The application features a colorful, kid-friendly interface with product browsing capabilities across different categories (boys, girls, babies, toddlers). It's built as a full-stack application with an Express.js backend and a React frontend using modern technologies like Drizzle ORM for database management and shadcn/ui for the component library.
 
 # User Preferences
 
